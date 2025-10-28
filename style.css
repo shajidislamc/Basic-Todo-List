@@ -54,8 +54,8 @@ p{
 #add-btn{
     margin-left: 10px;
     padding: 10px 20px;
-    background: #4e54c8;
-    color:#fff;
+    background: #283288;
+    color:#fefefe;
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -65,9 +65,9 @@ p{
 }
 
 #add-btn:hover {
-    background: #8f94fb;
+    background: #87cffc;
     transform: translateY(-2px);
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
 }
 
 /* Todo List Contaier */
@@ -76,7 +76,7 @@ p{
     margin-top: 30px;
     padding: 0;
     width: 360px;
-    background: rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.2);
     border-radius: 16px;
     backdrop-filter: blur(12px);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
@@ -95,12 +95,12 @@ p{
 }
 
 #todo-list li:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.4);
 } 
 
 /* Checkbox styling */
 #todo-list input[type="checkbox"]{
-    accent-color: #50fa7b;
+    accent-color: #02fd41;
     transform: scale(1.3);
     margin-right: 10px;
 }
@@ -114,13 +114,13 @@ p{
 }
 
 #todo-list span:hover{
-    color: #a3ffea;
+    color: #5bb2f9;
 }
 
 /* Delete Button */
 #todo-list button {
-    background: #ff4b5c;
-    color: #fff;
+    background: #ff4343;
+    /* color: #fff; */
     border: none;
     border-radius: 6px;
     padding: 6px 12px;
@@ -130,7 +130,7 @@ p{
 }
 
 #todo-list button:hover {
-    background: #ff6b81;
+    background: #e20223;
     transform: scale(1.05);
 }
 
